@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rsync
 - **Description:** Rsync
-- **Implementation:** Rust crate — 2 source file(s), ~108 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~642 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** rsync: rsyncd.conf + filter-rule model (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
