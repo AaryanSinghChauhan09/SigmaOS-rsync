@@ -1,5 +1,9 @@
 //! SigmaOS-rsync — backend-dispatch library.
+//!
+//! Plus an rsync model: rsyncd.conf parser, .rsync-filter rules,
+//! glob matching (** / classes / anchoring), first-match decisions.
 #![forbid(unsafe_code)]
+pub mod rsync;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
