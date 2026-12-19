@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rsync-maintenance
-description: Maintain SigmaOS-rsync (system): Rsync
+description: "Maintain SigmaOS-rsync (system): Rsync"
 ---
 
 # SigmaOS-rsync Maintenance & Parity Skill
