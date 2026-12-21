@@ -7,7 +7,7 @@ description = "rsync backend-dispatch wrapper - file sync CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rsync"]
 depends_on = []
 
 [maturity]
