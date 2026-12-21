@@ -3,7 +3,7 @@ name = "SigmaOS-rsync"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Rsync"
+description = "SigmaOS-rsync — Backup component for SigmaOS."
 upstream = []
 
 [contract]
