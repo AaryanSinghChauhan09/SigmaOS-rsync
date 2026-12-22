@@ -4,7 +4,7 @@ Rsync
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rsync`
 - **Maturity:** Implemented
 - **Language:** rust
 
