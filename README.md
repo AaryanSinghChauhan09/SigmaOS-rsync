@@ -1,6 +1,6 @@
 # SigmaOS-rsync
 
-- **Description:** SigmaOS-rsync — Backup component for SigmaOS.
+- **Description:** rsync backend-dispatch wrapper - file sync CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~642 non-empty LOC
 - **Tests:** `tests/` present

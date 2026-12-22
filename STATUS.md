@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rsync
+- **Description:** rsync backend-dispatch wrapper - file sync CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rsync` · Version `0.1.0` · Kind `backup` · Category `Backup`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
